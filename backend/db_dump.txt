@@ -1,0 +1,8 @@
+
+--- DATA STORED IN YOUR MYSQL DATABASE ---
+ID    EMAIL                     ROLE       JOB TITLE            HASHED PASSWORD (SECURE)
+----------------------------------------------------------------------------------------------------
+1     admin@gmail.com           admin      N/A                  $2b$12$Girw8lPS...
+2     PASUPULETIKALYANNAGU@gmail.com user       N/A                  $2b$12$/4wknJZE...
+----------------------------------------------------------------------------------------------------
+Total Users: 2
